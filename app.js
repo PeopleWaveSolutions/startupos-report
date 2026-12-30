@@ -62,23 +62,7 @@ document.querySelectorAll("#gallery .tab-btn").forEach((btn) => {
   });
 });
 
-// Hero frame opens course player directly in lightbox
-const heroFrame = document.getElementById("heroFrame");
-const openHero = () => {
-  const idx = visibleShots.findIndex((s) => s.file === "03_course_player.png");
-  if (idx >= 0) openLightbox(idx);
-  else {
-    visibleShots = SHOTS.slice();
-    openLightbox(SHOTS.findIndex((s) => s.file === "03_course_player.png"));
-  }
-};
-heroFrame.addEventListener("click", openHero);
-heroFrame.addEventListener("keydown", (e) => {
-  if (e.key === "Enter" || e.key === " ") {
-    e.preventDefault();
-    openHero();
-  }
-});
+// Hero image removed: boxes organized by type lead the page.
 
 // Lightbox
 const lightbox = document.getElementById("lightbox");

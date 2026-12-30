@@ -36,24 +36,10 @@
             <p class="hero-lead">
               Live deployment endpoints, scale-test telemetry, verified screens across all five roles, and searchable R-001 to R-080 requirements traceability.
             </p>
-            <ul class="hero-list">
-              <li>9 Quarkus microservices UP</li>
-              <li>16/16 Prometheus scrape targets healthy</li>
-              <li>Apache Superset BI &amp; Grafana live</li>
-              <li>50,000+ user records, 523 courses, 40,190 enrolments, and 2&times; preset activity loaded</li>
-            </ul>
           </div>
         </div>
 
-        <div class="hero-frame" id="heroFrame" role="button" tabindex="0" aria-label="Enlarge 2-column course player screenshot">
-          <img src="assets/03_course_player.png" alt="StartupOS 2-column course player" />
-        </div>
-      </div>
-    </section>
-
-    <section aria-label="Key deployment figures">
-      <div class="wrap">
-        <div class="figures">
+        <div class="figures" aria-label="Key deployment figures">
           <div class="fig-item"><div class="fig-val">523</div><div class="fig-lbl">Published courses</div></div>
           <div class="fig-item"><div class="fig-val">40,190</div><div class="fig-lbl">Course enrolments</div></div>
           <div class="fig-item"><div class="fig-val">5,007</div><div class="fig-lbl">Certificates issued</div></div>
@@ -61,53 +47,87 @@
           <div class="fig-item"><div class="fig-val">1,019</div><div class="fig-lbl">Video lessons</div></div>
           <div class="fig-item"><div class="fig-val">2.3 s</div><div class="fig-lbl">Gemini Copilot avg</div></div>
         </div>
+
+        <div class="overview-grid" aria-label="Implementation summary by type">
+          <div class="info-box">
+            <span class="info-box__num">PLATFORM</span>
+            <h2 class="info-box__title">Infrastructure &amp; Shell</h2>
+            <ul>
+              <li>9 Quarkus microservices UP on OKE Hyderabad (ap-hyderabad-1)</li>
+              <li>Unified Light &amp; Dark themes with top-right toggle</li>
+              <li>Docked left sidebar, Ctrl+K global search &amp; role quick actions</li>
+              <li>English &amp; Telugu localization (en.json / te.json)</li>
+            </ul>
+          </div>
+          <div class="info-box">
+            <span class="info-box__num">DATASET</span>
+            <h2 class="info-box__title">Scale &amp; Content Loaded</h2>
+            <ul>
+              <li>50,000+ user records across Hub &amp; 5 regional Spokes</li>
+              <li>523 courses &amp; 1,019 MP4 videos via OCI Object Storage</li>
+              <li>40,190 enrolments, 5,007 certificates, 512 quizzes</li>
+              <li>24 PDF/DOCX/XLSX/PPTX assets rendered inline via pdf.js</li>
+            </ul>
+          </div>
+          <div class="info-box">
+            <span class="info-box__num">AI, BI &amp; OPS</span>
+            <h2 class="info-box__title">Intelligence &amp; Telemetry</h2>
+            <ul>
+              <li>Gemini 3.1 Flash Lite Copilot (2.3 s avg response latency)</li>
+              <li>Apache Superset BI connected to 5 live Postgres DBs</li>
+              <li>Grafana observability with 16/16 Prometheus targets healthy</li>
+              <li>2&times; preset activity simulation across all 7 demo personas</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
     <section class="chapter" id="access">
-      <div class="wrap chapter-grid">
-        <div class="chapter-aside">
-          <span class="chapter-num">01</span>
-          <h2 class="chapter-title">Access &amp; Personas</h2>
-          <p class="chapter-note">
-            Passwords and tokens are omitted from this public page. Authorized reviewers may request credentials directly from the RTIH or PeopleWave team.
-          </p>
+      <div class="wrap">
+        <div class="wide-head">
+          <h2><span class="chapter-num">01</span>Access &amp; Personas</h2>
+          <span class="mono" style="color: var(--stone);">Passwords omitted — request from RTIH / PeopleWave team</span>
         </div>
-        <div>
-          <h3 class="subhead">Platform, BI &amp; Observability</h3>
-          <div class="table-scroll">
-            <table class="ledger">
-              <thead>
-                <tr><th>Component</th><th>URL</th><th>Auth</th><th>Notes</th></tr>
-              </thead>
-              <tbody>
-                <tr><td><strong>Web Application</strong></td><td><a href="https://rtih.peoplewave.in" target="_blank" rel="noopener">rtih.peoplewave.in</a></td><td>OIDC / Presets</td><td>All 5 role workspaces</td></tr>
-                <tr><td><strong>API Gateway</strong></td><td><code>api.rtih.peoplewave.in</code></td><td>Bearer JWT</td><td>9 Quarkus microservices</td></tr>
-                <tr><td><strong>Apache Superset</strong></td><td><a href="https://superset.rtih.peoplewave.in" target="_blank" rel="noopener">superset.rtih.peoplewave.in</a></td><td>Superset login</td><td>5 Postgres DBs, 3 dashboards</td></tr>
-                <tr><td><strong>Grafana</strong></td><td><a href="https://grafana.rtih.peoplewave.in" target="_blank" rel="noopener">grafana.rtih.peoplewave.in</a></td><td>Grafana login</td><td>Prometheus + Postgres, 4 dashboards</td></tr>
-                <tr><td><strong>Status Page</strong></td><td><a href="https://rtih.peoplewave.in/status" target="_blank" rel="noopener">rtih.peoplewave.in/status</a></td><td>Public</td><td>Real-time service health (R-018)</td></tr>
-                <tr><td><strong>Documentation</strong></td><td><a href="https://docs.rtih.peoplewave.in" target="_blank" rel="noopener">docs.rtih.peoplewave.in</a></td><td>Public</td><td>Learner &amp; operator guides</td></tr>
-                <tr><td><strong>LiveKit Server</strong></td><td><code>livekit.rtih.peoplewave.in</code></td><td>Service token</td><td>Live classes &amp; recording (R-014)</td></tr>
-              </tbody>
-            </table>
+        <div class="two-col-boxes">
+          <div class="box-panel">
+            <h3 class="subhead">Platform, BI &amp; Observability</h3>
+            <div class="table-scroll" style="border: 0; box-shadow: none; padding: 0;">
+              <table class="ledger">
+                <thead>
+                  <tr><th>Component</th><th>URL</th><th>Auth</th><th>Notes</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Web Application</strong></td><td><a href="https://rtih.peoplewave.in" target="_blank" rel="noopener">rtih.peoplewave.in</a></td><td>OIDC / Presets</td><td>All 5 role workspaces</td></tr>
+                  <tr><td><strong>API Gateway</strong></td><td><code>api.rtih.peoplewave.in</code></td><td>Bearer JWT</td><td>9 Quarkus microservices</td></tr>
+                  <tr><td><strong>Apache Superset</strong></td><td><a href="https://superset.rtih.peoplewave.in" target="_blank" rel="noopener">superset.rtih.peoplewave.in</a></td><td>Superset login</td><td>5 Postgres DBs, 3 dashboards</td></tr>
+                  <tr><td><strong>Grafana</strong></td><td><a href="https://grafana.rtih.peoplewave.in" target="_blank" rel="noopener">grafana.rtih.peoplewave.in</a></td><td>Grafana login</td><td>Prometheus + Postgres, 4 dashboards</td></tr>
+                  <tr><td><strong>Status Page</strong></td><td><a href="https://rtih.peoplewave.in/status" target="_blank" rel="noopener">rtih.peoplewave.in/status</a></td><td>Public</td><td>Real-time service health (R-018)</td></tr>
+                  <tr><td><strong>Documentation</strong></td><td><a href="https://docs.rtih.peoplewave.in" target="_blank" rel="noopener">docs.rtih.peoplewave.in</a></td><td>Public</td><td>Learner &amp; operator guides</td></tr>
+                  <tr><td><strong>LiveKit Server</strong></td><td><code>livekit.rtih.peoplewave.in</code></td><td>Service token</td><td>Live classes &amp; recording (R-014)</td></tr>
+                </tbody>
+              </table>
+            </div>
           </div>
 
-          <h3 class="subhead">Demo Personas</h3>
-          <div class="table-scroll">
-            <table class="ledger">
-              <thead>
-                <tr><th>Persona</th><th>Role</th><th>Location</th><th>Account ID</th><th>Route</th></tr>
-              </thead>
-              <tbody>
-                <tr><td><strong>Ananya Reddy</strong></td><td>Participant</td><td>Visakhapatnam</td><td><code>founder-user-002</code></td><td><code>/dashboard/participant</code></td></tr>
-                <tr><td><strong>Ravi Kumar</strong></td><td>Participant</td><td>Amaravati Hub</td><td><code>founder-user-001</code></td><td><code>/dashboard/participant</code></td></tr>
-                <tr><td><strong>Dr. Priya Sharma</strong></td><td>Mentor</td><td>Amaravati Hub</td><td><code>mentor-user-001</code></td><td><code>/dashboard/mentor</code></td></tr>
-                <tr><td><strong>Vizag Coordinator</strong></td><td>Spoke Coordinator</td><td>Visakhapatnam</td><td><code>coordinator-user-001</code></td><td><code>/dashboard/coordinator</code></td></tr>
-                <tr><td><strong>Rajahmundry Coordinator</strong></td><td>Spoke Coordinator</td><td>Rajahmundry</td><td><code>coordinator-user-002</code></td><td><code>/dashboard/coordinator</code></td></tr>
-                <tr><td><strong>RTIH Admin</strong></td><td>Administrator</td><td>Amaravati Hub</td><td><code>admin-user-001</code></td><td><code>/dashboard/admin</code></td></tr>
-                <tr><td><strong>CM Office</strong></td><td>CM Office</td><td>Amaravati Hub</td><td><code>cm-user-001</code></td><td><code>/dashboard/cm-office</code></td></tr>
-              </tbody>
-            </table>
+          <div class="box-panel">
+            <h3 class="subhead">Demo Personas</h3>
+            <div class="table-scroll" style="border: 0; box-shadow: none; padding: 0;">
+              <table class="ledger">
+                <thead>
+                  <tr><th>Persona</th><th>Role</th><th>Location</th><th>Account ID</th><th>Route</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Ananya Reddy</strong></td><td>Participant</td><td>Visakhapatnam</td><td><code>founder-user-002</code></td><td><code>/dashboard/participant</code></td></tr>
+                  <tr><td><strong>Ravi Kumar</strong></td><td>Participant</td><td>Amaravati Hub</td><td><code>founder-user-001</code></td><td><code>/dashboard/participant</code></td></tr>
+                  <tr><td><strong>Dr. Priya Sharma</strong></td><td>Mentor</td><td>Amaravati Hub</td><td><code>mentor-user-001</code></td><td><code>/dashboard/mentor</code></td></tr>
+                  <tr><td><strong>Vizag Coordinator</strong></td><td>Spoke Coordinator</td><td>Visakhapatnam</td><td><code>coordinator-user-001</code></td><td><code>/dashboard/coordinator</code></td></tr>
+                  <tr><td><strong>Rajahmundry Coordinator</strong></td><td>Spoke Coordinator</td><td>Rajahmundry</td><td><code>coordinator-user-002</code></td><td><code>/dashboard/coordinator</code></td></tr>
+                  <tr><td><strong>RTIH Admin</strong></td><td>Administrator</td><td>Amaravati Hub</td><td><code>admin-user-001</code></td><td><code>/dashboard/admin</code></td></tr>
+                  <tr><td><strong>CM Office</strong></td><td>CM Office</td><td>Amaravati Hub</td><td><code>cm-user-001</code></td><td><code>/dashboard/cm-office</code></td></tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
       </div>
