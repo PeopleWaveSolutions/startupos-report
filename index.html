@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RTIH StartupOS — Implementation Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <button class="mobile-nav-btn" id="mobileNavBtn" aria-label="Toggle navigation">Menu</button>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        StartupOS LMS
+        <span>RTIH Implementation Record</span>
+      </div>
+      <nav aria-label="Sections">
+        <div class="nav-group-label">Overview</div>
+        <a href="#overview" class="active">Executive Summary</a>
+        <a href="#access">Access &amp; Endpoints</a>
+        <a href="#dataset">Scale Dataset</a>
+
+        <div class="nav-group-label">Visual Evidence</div>
+        <a href="#gallery">Platform Screenshots</a>
+
+        <div class="nav-group-label">Traceability</div>
+        <a href="#requirements">Requirements (R-001–R-080)</a>
+      </nav>
+      <div class="sidebar-foot">
+        OCI Hyderabad (ap-hyderabad-1)<br />
+        Updated 30 December 2026<br />
+        PeopleWave Solutions LLP
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar-logos">
+        <img class="rtih" src="assets/logo-rtih.png" alt="RTIH" />
+        <img class="pw" src="assets/logo-pw.png" alt="PeopleWave Solutions" />
+      </header>
+
+      <section id="overview">
+        <div class="eyebrow">Pilot Platform &middot; Technical Record</div>
+        <h1>StartupOS LMS Implementation</h1>
+        <p class="lead">
+          Interactive reference for the Ratan Tata Innovation Hub (RTIH) deployment: live endpoints, scale dataset metrics, verified UI screenshots across all five roles, and searchable R-001&ndash;R-080 requirements traceability.
+        </p>
+
+        <div class="status-bullets">
+          <div class="label">Status: Active &middot; Load-Test Data Loaded</div>
+          <ul>
+            <li>9 Quarkus microservices UP</li>
+            <li>16/16 Prometheus scrape targets healthy</li>
+            <li>Apache Superset BI &amp; Grafana live</li>
+            <li>50,000+ user records, 523 courses, 40,190 enrolments, and 2&times; preset user activity simulation loaded for pilot evaluation</li>
+          </ul>
+        </div>
+
+        <div class="kpi-strip" aria-label="Key deployment metrics">
+          <div><div class="kpi-lbl">Published Courses</div><div class="kpi-val">523</div></div>
+          <div><div class="kpi-lbl">Enrolments</div><div class="kpi-val">40,190</div></div>
+          <div><div class="kpi-lbl">Certificates Issued</div><div class="kpi-val">5,007</div></div>
+          <div><div class="kpi-lbl">Services UP (Prom)</div><div class="kpi-val">16 / 16</div></div>
+          <div><div class="kpi-lbl">Video Lessons</div><div class="kpi-val">1,019</div></div>
+          <div><div class="kpi-lbl">Library Assets (PDF)</div><div class="kpi-val">24</div></div>
+          <div><div class="kpi-lbl">Ventures / Milestones</div><div class="kpi-val">1,010 / 5,049</div></div>
+          <div><div class="kpi-lbl">AI Copilot (Gemini)</div><div class="kpi-val">2.3 s avg</div></div>
+        </div>
+      </section>
+
+      <section id="access">
+        <h2>1. Access Links &amp; Dashboards</h2>
+        <div class="note">
+          <strong>Security note:</strong> Passwords and service tokens are intentionally omitted from this web explorer. Authorized reviewers should request access credentials from the RTIH or PeopleWave implementation team.
+        </div>
+
+        <h3>1.1 Platform, BI &amp; Observability Endpoints</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Component</th><th>URL</th><th>Authentication</th><th>Notes</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>StartupOS Web App</strong></td><td><a href="https://rtih.peoplewave.in" target="_blank" rel="noopener">https://rtih.peoplewave.in</a></td><td>Login presets / Keycloak OIDC</td><td>Main portal for all 5 roles</td></tr>
+              <tr><td><strong>API Gateway</strong></td><td><code>https://api.rtih.peoplewave.in</code></td><td>Bearer JWT (Keycloak)</td><td>9 Quarkus microservices</td></tr>
+              <tr><td><strong>Apache Superset BI</strong></td><td><a href="https://superset.rtih.peoplewave.in" target="_blank" rel="noopener">https://superset.rtih.peoplewave.in</a></td><td>Superset login</td><td>5 Postgres DBs, 8 datasets, 3 dashboards</td></tr>
+              <tr><td><strong>Grafana Observability</strong></td><td><a href="https://grafana.rtih.peoplewave.in" target="_blank" rel="noopener">https://grafana.rtih.peoplewave.in</a></td><td>Grafana login</td><td>Prometheus + Postgres, 4 dashboards</td></tr>
+              <tr><td><strong>Public Status Page</strong></td><td><a href="https://rtih.peoplewave.in/status" target="_blank" rel="noopener">https://rtih.peoplewave.in/status</a></td><td>Public (no auth)</td><td>Real-time service health (R-018)</td></tr>
+              <tr><td><strong>Public Documentation</strong></td><td><a href="https://docs.rtih.peoplewave.in" target="_blank" rel="noopener">https://docs.rtih.peoplewave.in</a></td><td>Public (no auth)</td><td>Learner &amp; user guides</td></tr>
+              <tr><td><strong>LiveKit Video Server</strong></td><td><code>https://livekit.rtih.peoplewave.in</code></td><td>Service token</td><td>Live classes &amp; recording (R-014)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>1.2 Pre-Configured Demo Personas</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Persona</th><th>Role</th><th>Spoke / Hub</th><th>Account ID</th><th>Landing Route</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Ananya Reddy</strong></td><td>Participant</td><td>Visakhapatnam</td><td><code>founder-user-002</code></td><td><code>/dashboard/participant</code></td></tr>
+              <tr><td><strong>Ravi Kumar</strong></td><td>Participant</td><td>Amaravati Hub</td><td><code>founder-user-001</code></td><td><code>/dashboard/participant</code></td></tr>
+              <tr><td><strong>Dr. Priya Sharma</strong></td><td>Mentor</td><td>Amaravati Hub</td><td><code>mentor-user-001</code></td><td><code>/dashboard/mentor</code></td></tr>
+              <tr><td><strong>Vizag Coordinator</strong></td><td>Spoke Coordinator</td><td>Visakhapatnam</td><td><code>coordinator-user-001</code></td><td><code>/dashboard/coordinator</code></td></tr>
+              <tr><td><strong>Rajahmundry Coordinator</strong></td><td>Spoke Coordinator</td><td>Rajahmundry</td><td><code>coordinator-user-002</code></td><td><code>/dashboard/coordinator</code></td></tr>
+              <tr><td><strong>RTIH Admin</strong></td><td>Administrator</td><td>Amaravati Hub</td><td><code>admin-user-001</code></td><td><code>/dashboard/admin</code></td></tr>
+              <tr><td><strong>CM Office</strong></td><td>CM Office</td><td>Amaravati Hub</td><td><code>cm-user-001</code></td><td><code>/dashboard/cm-office</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="dataset">
+        <h2>2. Load-Test Dataset &amp; 2&times; Preset Simulation</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Domain</th><th>Metric</th><th>Volume / Verification</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Users &amp; Cohorts</td><td>Registered user records</td><td>50,000+ statistically seeded users across Hub &amp; 5 Spokes</td></tr>
+              <tr><td>Learning Catalogue</td><td>Published courses &amp; video lessons</td><td>523 courses; 1,019 MP4 video lessons streamed same-origin from OCI Object Storage</td></tr>
+              <tr><td>Enrolments &amp; Credentials</td><td>Course enrolments &amp; certificates</td><td>40,190 enrolments; 5,007 verified certificates issued</td></tr>
+              <tr><td>Knowledge Library</td><td>Multi-format documents</td><td>24 published PDF/DOCX/XLSX/PPTX assets rendered inline via pdf.js</td></tr>
+              <tr><td>Assessments &amp; Community</td><td>Quizzes, discussions &amp; replies</td><td>512 published quizzes; 609 forum threads; 2,409 replies</td></tr>
+              <tr><td>Ventures &amp; TRL</td><td>Ventures &amp; milestones</td><td>1,010 ventures; 5,049 milestones mapped to TRL stages</td></tr>
+              <tr><td>Activity Simulation</td><td>2&times; preset vs baseline ratio</td><td><code>lms_activity_events</code>: 40.0 vs 20.0/user &middot; <code>audit_log</code>: 30.0 vs 15.0/actor &middot; <code>ai_interactions</code>: 8 vs 4/user</td></tr>
+              <tr><td>AI Copilot</td><td>Average response latency</td><td>Gemini 3.1 Flash Lite: 2,319 ms avg (down from 9,006 ms)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="gallery">
+        <h2>3. Live Platform Screenshots</h2>
+        <div class="toolbar" role="tablist" aria-label="Filter screenshots">
+          <button class="tab-btn active" data-cat="all" role="tab">All (14)</button>
+          <button class="tab-btn" data-cat="roles" role="tab">Role Workspaces (5)</button>
+          <button class="tab-btn" data-cat="learning" role="tab">Learning &amp; AI (7)</button>
+          <button class="tab-btn" data-cat="ops" role="tab">Observability &amp; BI (2)</button>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </section>
+
+      <section id="requirements">
+        <h2>4. Requirements Traceability Matrix (R-001 &ndash; R-080)</h2>
+        <div class="req-controls">
+          <input type="search" id="reqSearch" placeholder="Search ID, summary, or evidence..." aria-label="Search requirements" />
+          <select id="phaseFilter" aria-label="Filter by phase">
+            <option value="">All phases</option>
+            <option value="Phase 1">Phase 1 (R-001–R-020)</option>
+            <option value="Phase 2">Phase 2 (R-021–R-040)</option>
+            <option value="Phase 3">Phase 3 (R-041–R-060)</option>
+            <option value="Phase 4">Phase 4 (R-061–R-080)</option>
+          </select>
+          <select id="statusFilter" aria-label="Filter by status">
+            <option value="">All statuses</option>
+            <option value="Live">Live</option>
+            <option value="Partial">Partial</option>
+            <option value="Planned">Planned</option>
+          </select>
+          <select id="priFilter" aria-label="Filter by priority">
+            <option value="">All priorities</option>
+            <option value="M">Must (M)</option>
+            <option value="H">High (H)</option>
+          </select>
+          <button class="btn-export" id="exportCsvBtn" type="button">Export CSV</button>
+          <span class="req-count" id="reqCount"></span>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Req</th>
+                <th>Phase</th>
+                <th class="center">Pri</th>
+                <th>Requirement Summary</th>
+                <th>Status</th>
+                <th>Evidence / Notes</th>
+              </tr>
+            </thead>
+            <tbody id="reqBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <footer>
+        <span>RTIH StartupOS LMS &middot; Technical Implementation Record</span>
+        <span>Updated 30 December 2026 &middot; PeopleWave Solutions LLP</span>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+    <div class="lightbox-inner">
+      <div class="lightbox-bar">
+        <span id="lightboxCap"></span>
+        <div>
+          <button id="lbPrev" type="button">&larr; Prev</button>
+          <button id="lbNext" type="button">Next &rarr;</button>
+          <button id="lbClose" type="button">Close (Esc)</button>
+        </div>
+      </div>
+      <img id="lightboxImg" src="" alt="" />
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

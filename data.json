@@ -1,0 +1,642 @@
+[
+  {
+    "id": "R-001",
+    "phase": "Phase 1",
+    "priority": "M",
+    "summary": "Course & learning-content management (modules, lessons, prereqs, publish/retire)",
+    "status": "Live",
+    "evidence": "523 published courses in catalogue"
+  },
+  {
+    "id": "R-002",
+    "phase": "Phase 1",
+    "priority": "M",
+    "summary": "Course assignment & provisioning (self/manual/auto/approval enrolment)",
+    "status": "Live",
+    "evidence": "40,190 enrolments; admin assignment & approval UI"
+  },
+  {
+    "id": "R-003",
+    "phase": "Phase 1",
+    "priority": "M",
+    "summary": "Chapter-wise assignments with qualifying-mark progression",
+    "status": "Live",
+    "evidence": "Quizzes & course progression_mode"
+  },
+  {
+    "id": "R-004",
+    "phase": "Phase 1",
+    "priority": "M",
+    "summary": "Admin monitoring dashboard & follow-up tickets",
+    "status": "Live",
+    "evidence": "Admin dashboard & /dashboard/admin/tickets"
+  },
+  {
+    "id": "R-005",
+    "phase": "Phase 1",
+    "priority": "M",
+    "summary": "Profile-based course recommendations",
+    "status": "Live",
+    "evidence": "Participant dashboard Recommended for you"
+  },
+  {
+    "id": "R-006",
+    "phase": "Phase 1",
+    "priority": "M",
+    "summary": "External LMS integration & consolidated reporting",
+    "status": "Partial / Config Pending",
+    "evidence": "APIs & UI ready; external LMS creds pending"
+  },
+  {
+    "id": "R-007",
+    "phase": "Phase 1",
+    "priority": "M",
+    "summary": "Role-specific workspaces (Founder, Mentor, Coordinator, CM, Admin)",
+    "status": "Live",
+    "evidence": "All 5 role workspaces live (see screenshots)"
+  },
+  {
+    "id": "R-008",
+    "phase": "Phase 1",
+    "priority": "M",
+    "summary": "RBAC enforced on every request",
+    "status": "Live",
+    "evidence": "Keycloak OIDC + service-level RBAC guards"
+  },
+  {
+    "id": "R-009",
+    "phase": "Phase 1",
+    "priority": "M",
+    "summary": "Hierarchical org structure (Hub, 5 Spokes, cohorts, teams)",
+    "status": "Live",
+    "evidence": "/dashboard/admin/organisation & /spokes"
+  },
+  {
+    "id": "R-010",
+    "phase": "Phase 1",
+    "priority": "M",
+    "summary": "Bulk user CSV/Excel import with validation & error report",
+    "status": "Live",
+    "evidence": "/dashboard/admin/participants import workflow"
+  },
+  {
+    "id": "R-011",
+    "phase": "Phase 1",
+    "priority": "M",
+    "summary": "Separate internal staff vs external ecosystem user populations",
+    "status": "Live",
+    "evidence": "Separate onboarding, consent & access rules"
+  },
+  {
+    "id": "R-012",
+    "phase": "Phase 1",
+    "priority": "M",
+    "summary": "Age-aware onboarding (<18 guardian consent, DPDP Act 2023)",
+    "status": "Live",
+    "evidence": "Held-account guard & guardian consent flow"
+  },
+  {
+    "id": "R-013",
+    "phase": "Phase 1",
+    "priority": "M",
+    "summary": "Video lessons (MP4/WebM up to 2 GB, HLS/DASH, seek/resume)",
+    "status": "Live",
+    "evidence": "1,019 video lessons streaming from OCI Object Storage"
+  },
+  {
+    "id": "R-014",
+    "phase": "Phase 1",
+    "priority": "M",
+    "summary": "Automatic live class recording & playback",
+    "status": "Live",
+    "evidence": "livekit-server + livekit-egress deployed"
+  },
+  {
+    "id": "R-015",
+    "phase": "Phase 1",
+    "priority": "M",
+    "summary": "Mentor sessions booking & availability management",
+    "status": "Live",
+    "evidence": "32 sessions; Mentor dashboard live"
+  },
+  {
+    "id": "R-016",
+    "phase": "Phase 1",
+    "priority": "M",
+    "summary": "Programme oversight dashboards, graduations & verified certificates",
+    "status": "Live",
+    "evidence": "CM Office dashboard; 5,007 certificates issued"
+  },
+  {
+    "id": "R-017",
+    "phase": "Phase 1",
+    "priority": "M",
+    "summary": "Mobile-optimised Spoke Coordinator dashboard",
+    "status": "Live",
+    "evidence": "Coordinator dashboard with clickable venture rows"
+  },
+  {
+    "id": "R-018",
+    "phase": "Phase 1",
+    "priority": "M",
+    "summary": "Public real-time status page (no auth)",
+    "status": "Live",
+    "evidence": "rtih.peoplewave.in/status + Grafana/Prometheus"
+  },
+  {
+    "id": "R-019",
+    "phase": "Phase 1",
+    "priority": "M",
+    "summary": "Upload/delivery of PDF/PPTX/DOCX/XLSX/image/audio/HTML5 + Library",
+    "status": "Live",
+    "evidence": "24 PDF-backed assets rendered inline via pdf.js"
+  },
+  {
+    "id": "R-020",
+    "phase": "Phase 1",
+    "priority": "M",
+    "summary": "Audience-based visibility per content item",
+    "status": "Live",
+    "evidence": "PUBLIC / REGISTERED / RESTRICTED enforced"
+  },
+  {
+    "id": "R-021",
+    "phase": "Phase 2",
+    "priority": "H",
+    "summary": "Cohort-based programmes, capacity/waitlists, application scoring",
+    "status": "Live",
+    "evidence": "5 active cohorts; /dashboard/admin/programs"
+  },
+  {
+    "id": "R-022",
+    "phase": "Phase 2",
+    "priority": "H",
+    "summary": "Stage gates with defined reviews, milestones & outcomes",
+    "status": "Live",
+    "evidence": "5,049 milestones with clickable detail modal"
+  },
+  {
+    "id": "R-023",
+    "phase": "Phase 2",
+    "priority": "H",
+    "summary": "Startup & mentor profiles with availability, history, feedback",
+    "status": "Live",
+    "evidence": "1,010 ventures, 501 founders, 12 mentor matches"
+  },
+  {
+    "id": "R-024",
+    "phase": "Phase 2",
+    "priority": "H",
+    "summary": "Multi-Hub / Multi-Spoke shared catalogue & delegated admin",
+    "status": "Live",
+    "evidence": "Vizag & Rajahmundry coordinator presets verified"
+  },
+  {
+    "id": "R-025",
+    "phase": "Phase 2",
+    "priority": "H",
+    "summary": "Session scheduling, Google/Outlook invites, Zoom/Meet/Teams",
+    "status": "Partial / Config Pending",
+    "evidence": "Built-in LiveKit live; external OAuth creds pending"
+  },
+  {
+    "id": "R-026",
+    "phase": "Phase 2",
+    "priority": "H",
+    "summary": "Blended learning & scheduled (drip) content release",
+    "status": "Live",
+    "evidence": "Supported in lms-service scheduling"
+  },
+  {
+    "id": "R-027",
+    "phase": "Phase 2",
+    "priority": "H",
+    "summary": "Learner calendar with iCal export & discussion forums",
+    "status": "Live",
+    "evidence": "609 forum threads, 2,409 replies"
+  },
+  {
+    "id": "R-028",
+    "phase": "Phase 2",
+    "priority": "H",
+    "summary": "Configurable profile fields & institution/programme grouping",
+    "status": "Live",
+    "evidence": "/dashboard/admin/profile-fields & /groups"
+  },
+  {
+    "id": "R-029",
+    "phase": "Phase 2",
+    "priority": "H",
+    "summary": "TRAI DLT SMS, targeted announcements, opt-out preferences",
+    "status": "Partial / Config Pending",
+    "evidence": "Announcements & prefs live; live DLT creds pending"
+  },
+  {
+    "id": "R-030",
+    "phase": "Phase 2",
+    "priority": "H",
+    "summary": "Events management, attendance, feedback, certificates",
+    "status": "Live",
+    "evidence": "Events module active (Demo Day 2027)"
+  },
+  {
+    "id": "R-031",
+    "phase": "Phase 2",
+    "priority": "H",
+    "summary": "Central content library with search, tags, reuse & embeds",
+    "status": "Live",
+    "evidence": "24 real PDF/DOCX/XLSX/PPTX assets"
+  },
+  {
+    "id": "R-032",
+    "phase": "Phase 2",
+    "priority": "H",
+    "summary": "Learning paths & filterable course catalogue",
+    "status": "Live",
+    "evidence": "523 courses filterable by category/spoke/level"
+  },
+  {
+    "id": "R-033",
+    "phase": "Phase 2",
+    "priority": "H",
+    "summary": "Personalised learner dashboard & global search",
+    "status": "Live",
+    "evidence": "Balanced 2-col dashboard & search person modal"
+  },
+  {
+    "id": "R-034",
+    "phase": "Phase 2",
+    "priority": "H",
+    "summary": "Native Android/iOS or PWA + low-bandwidth adaptive streaming",
+    "status": "Partial / Config Pending",
+    "evidence": "Responsive web + HLS live; store apps post-pilot"
+  },
+  {
+    "id": "R-035",
+    "phase": "Phase 2",
+    "priority": "H",
+    "summary": "English & Telugu UI/notifications, IST, INR formatting",
+    "status": "Live",
+    "evidence": "en.json & te.json active with locale switcher"
+  },
+  {
+    "id": "R-036",
+    "phase": "Phase 2",
+    "priority": "H",
+    "summary": "Video captions/transcripts & in-browser doc viewer (pdf.js)",
+    "status": "Live",
+    "evidence": "DocumentViewer (pdf.js) verified in Chrome"
+  },
+  {
+    "id": "R-037",
+    "phase": "Phase 2",
+    "priority": "H",
+    "summary": "Policy acknowledgement workflow with attestation & audit trail",
+    "status": "Live",
+    "evidence": "Policies page with clickable title modal"
+  },
+  {
+    "id": "R-038",
+    "phase": "Phase 2",
+    "priority": "M",
+    "summary": "Standard reports + role-based dashboards + XLSX/CSV/PDF export",
+    "status": "Live",
+    "evidence": "Superset BI + in-app reports"
+  },
+  {
+    "id": "R-039",
+    "phase": "Phase 2",
+    "priority": "H",
+    "summary": "Scheduled emailed reports & anonymised outcome reports",
+    "status": "Live",
+    "evidence": "SchedulesPanel & OutcomeReportPanel live"
+  },
+  {
+    "id": "R-040",
+    "phase": "Phase 2",
+    "priority": "H",
+    "summary": "Google Workspace / M365 & HRMS master data sync",
+    "status": "Partial / Config Pending",
+    "evidence": "hr_sync_* & UI built; tenant API keys pending"
+  },
+  {
+    "id": "R-041",
+    "phase": "Phase 3",
+    "priority": "M",
+    "summary": "Cloud-hosted SaaS in India region (no client install)",
+    "status": "Live",
+    "evidence": "OCI Hyderabad (ap-hyderabad-1)"
+  },
+  {
+    "id": "R-042",
+    "phase": "Phase 3",
+    "priority": "M",
+    "summary": "DPDP Act 2023 consent, retention & data requests",
+    "status": "Live",
+    "evidence": "Consent policies & /dashboard/admin/privacy"
+  },
+  {
+    "id": "R-043",
+    "phase": "Phase 3",
+    "priority": "M",
+    "summary": "Multi-tenant architecture with strict logical segregation",
+    "status": "Live",
+    "evidence": "Tenant-scoped IDs & service filters"
+  },
+  {
+    "id": "R-044",
+    "phase": "Phase 3",
+    "priority": "M",
+    "summary": "99.5% availability, RPO \u2264 24h, RTO \u2264 8h, DR test",
+    "status": "Partial / Governance",
+    "evidence": "Automated DB backups; formal annual DR drill post-pilot"
+  },
+  {
+    "id": "R-045",
+    "phase": "Phase 3",
+    "priority": "M",
+    "summary": "SSO (SAML 2.0 / OIDC), Google / Entra ID",
+    "status": "Live",
+    "evidence": "Keycloak OIDC live; IdP federation configurable"
+  },
+  {
+    "id": "R-046",
+    "phase": "Phase 3",
+    "priority": "M",
+    "summary": "MFA (mandatory admin), IP/geo, lockout, session timeout",
+    "status": "Partial / Config Pending",
+    "evidence": "Security UI live; enforce MFA at cutover"
+  },
+  {
+    "id": "R-047",
+    "phase": "Phase 3",
+    "priority": "M",
+    "summary": "Immutable audit trail (1+ year retention, exportable)",
+    "status": "Live",
+    "evidence": "SHA-256 hash-chained audit_log (408 rows)"
+  },
+  {
+    "id": "R-048",
+    "phase": "Phase 3",
+    "priority": "M",
+    "summary": "Student profile fields & under-18 tracking restrictions",
+    "status": "Live",
+    "evidence": "Profile fields + held-account protection"
+  },
+  {
+    "id": "R-049",
+    "phase": "Phase 3",
+    "priority": "M",
+    "summary": "TLS 1.2+, AES-256 at rest, malware scan on uploads",
+    "status": "Live",
+    "evidence": "letsencrypt-prod TLS + clamav deployed"
+  },
+  {
+    "id": "R-050",
+    "phase": "Phase 3",
+    "priority": "M",
+    "summary": "ISO 27001 / 27701 / SOC 2 Type II, OWASP Top 10",
+    "status": "Planned / Governance",
+    "evidence": "Vendor compliance package for sign-off"
+  },
+  {
+    "id": "R-051",
+    "phase": "Phase 3",
+    "priority": "M",
+    "summary": "24-hour breach notification & sub-processor disclosure",
+    "status": "Planned / Governance",
+    "evidence": "Contractual / operational SLA"
+  },
+  {
+    "id": "R-052",
+    "phase": "Phase 3",
+    "priority": "M",
+    "summary": "Granular permissions, self-reg approval, invite/domain assign",
+    "status": "Live",
+    "evidence": "/dashboard/admin/roles & group_join_rules"
+  },
+  {
+    "id": "R-053",
+    "phase": "Phase 3",
+    "priority": "M",
+    "summary": "Responsive 360px+ & WCAG 2.1 Level AA",
+    "status": "Live",
+    "evidence": "Carbon DS + focus-visible & ARIA labels"
+  },
+  {
+    "id": "R-054",
+    "phase": "Phase 3",
+    "priority": "M",
+    "summary": "Architecture/data-flow docs & quarterly release notes",
+    "status": "Live",
+    "evidence": "docs-public & docs-internal deployed"
+  },
+  {
+    "id": "R-055",
+    "phase": "Phase 3",
+    "priority": "M",
+    "summary": "Email & WhatsApp BSP notifications (EN/TE)",
+    "status": "Partial / Config Pending",
+    "evidence": "notification-service live; WhatsApp BSP creds pending"
+  },
+  {
+    "id": "R-056",
+    "phase": "Phase 3",
+    "priority": "M",
+    "summary": "Documented REST API (OpenAPI/Swagger) & webhooks",
+    "status": "Live",
+    "evidence": "Quarkus OpenAPI endpoints + integrations UI"
+  },
+  {
+    "id": "R-057",
+    "phase": "Phase 3",
+    "priority": "M",
+    "summary": "SCORM 1.2/2004, xAPI, cmi5 & LRS",
+    "status": "Live",
+    "evidence": "HtmlPackageFrame + xAPI/LRS hooks"
+  },
+  {
+    "id": "R-058",
+    "phase": "Phase 3",
+    "priority": "H",
+    "summary": "Built-in authoring tool & review/publish workflow",
+    "status": "Live",
+    "evidence": "LessonBlocksEditor & lms_course_reviews"
+  },
+  {
+    "id": "R-059",
+    "phase": "Phase 3",
+    "priority": "M",
+    "summary": "Assessment engine (MCQ, T/F, fill-blank, rubric, retakes)",
+    "status": "Live",
+    "evidence": "512 published quizzes"
+  },
+  {
+    "id": "R-060",
+    "phase": "Phase 3",
+    "priority": "M",
+    "summary": "Mandatory/recurring training & QR-verified certificates",
+    "status": "Live",
+    "evidence": "5,007 verified certificates"
+  },
+  {
+    "id": "R-061",
+    "phase": "Phase 4",
+    "priority": "M",
+    "summary": "No-code admin console, white-labelling, custom domain",
+    "status": "Live",
+    "evidence": "rtih.peoplewave.in + admin settings UI"
+  },
+  {
+    "id": "R-062",
+    "phase": "Phase 4",
+    "priority": "M",
+    "summary": "Staging/sandbox environment",
+    "status": "Partial / Governance",
+    "evidence": "Dedicated staging namespace at full rollout"
+  },
+  {
+    "id": "R-063",
+    "phase": "Phase 4",
+    "priority": "M",
+    "summary": "Implementation plan, milestones & sign-off",
+    "status": "Planned / Governance",
+    "evidence": "Project governance deliverable"
+  },
+  {
+    "id": "R-064",
+    "phase": "Phase 4",
+    "priority": "M",
+    "summary": "UAT test cases, defect log & pilot cohort",
+    "status": "Live",
+    "evidence": "Current Pilot active with load-test data"
+  },
+  {
+    "id": "R-065",
+    "phase": "Phase 4",
+    "priority": "M",
+    "summary": "Go-live checklist & 30-day hypercare",
+    "status": "Planned / Governance",
+    "evidence": "Post-pilot cutover deliverable"
+  },
+  {
+    "id": "R-066",
+    "phase": "Phase 4",
+    "priority": "M",
+    "summary": "Support SLAs (09:30\u201318:30 IST, 24\u00d77 critical)",
+    "status": "Planned / Governance",
+    "evidence": "Operational SLA post-pilot"
+  },
+  {
+    "id": "R-067",
+    "phase": "Phase 4",
+    "priority": "H",
+    "summary": "Admin training & train-the-trainer sessions",
+    "status": "Partial / Config Pending",
+    "evidence": "Docs live; training sessions scheduled"
+  },
+  {
+    "id": "R-068",
+    "phase": "Phase 4",
+    "priority": "H",
+    "summary": "Dashboard load < 3s (10 Mbps), video start < 3s (4G)",
+    "status": "Live",
+    "evidence": "Verified in Chrome; Grafana tracks latency"
+  },
+  {
+    "id": "R-069",
+    "phase": "Phase 4",
+    "priority": "H",
+    "summary": "Search < 2s (5,000 items), 10k-row reports < 30s",
+    "status": "Live",
+    "evidence": "Verified on 50k+ user / 523-course dataset"
+  },
+  {
+    "id": "R-070",
+    "phase": "Phase 4",
+    "priority": "M",
+    "summary": "Scale to 10,000 registered & 500 concurrent users",
+    "status": "Live",
+    "evidence": "50k+ user dataset seeded; formal load run pending"
+  },
+  {
+    "id": "R-071",
+    "phase": "Phase 4",
+    "priority": "M",
+    "summary": "Annual third-party VAPT & 30-day data deletion cert",
+    "status": "Planned / Governance",
+    "evidence": "Scheduled pre-production go-live"
+  },
+  {
+    "id": "R-072",
+    "phase": "Phase 4",
+    "priority": "H",
+    "summary": "Content version control with rollback",
+    "status": "Live",
+    "evidence": "lms_content_versions & lms_course_versions"
+  },
+  {
+    "id": "R-073",
+    "phase": "Phase 4",
+    "priority": "H",
+    "summary": "Video chapters, playback speed, resume, full-text search",
+    "status": "Live",
+    "evidence": "Streaming player + transcript/doc search"
+  },
+  {
+    "id": "R-074",
+    "phase": "Phase 4",
+    "priority": "H",
+    "summary": "Surveys, NPS, anonymous responses & impact tracking",
+    "status": "Live",
+    "evidence": "Surveys page with clickable links"
+  },
+  {
+    "id": "R-075",
+    "phase": "Phase 4",
+    "priority": "H",
+    "summary": "Learning analytics & custom report builder",
+    "status": "Live",
+    "evidence": "Superset BI + in-app ReportBuilder"
+  },
+  {
+    "id": "R-076",
+    "phase": "Phase 4",
+    "priority": "M",
+    "summary": "Live API / BI connector (CSV/JSON export)",
+    "status": "Live",
+    "evidence": "Superset connected to 5 live Postgres DBs"
+  },
+  {
+    "id": "R-077",
+    "phase": "Phase 4",
+    "priority": "H",
+    "summary": "Legacy data migration with validation plan",
+    "status": "Planned / Governance",
+    "evidence": "Dependent on RTIH legacy exports"
+  },
+  {
+    "id": "R-078",
+    "phase": "Phase 4",
+    "priority": "M",
+    "summary": "Automated reminders & escalation compliance dashboard",
+    "status": "Live",
+    "evidence": "notification-service + compliance views"
+  },
+  {
+    "id": "R-079",
+    "phase": "Phase 4",
+    "priority": "M",
+    "summary": "8-year training record retention",
+    "status": "Live",
+    "evidence": "Persistent OCI Block Volumes + retention policy"
+  },
+  {
+    "id": "R-080",
+    "phase": "Phase 4",
+    "priority": "M",
+    "summary": "Question banks with randomisation",
+    "status": "Live",
+    "evidence": "lms_bank_questions & quiz engine"
+  }
+]
