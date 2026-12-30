@@ -697,6 +697,194 @@ footer {
   color: var(--stone);
 }
 
+/* ── Auth gate (client-side AES-256-GCM vault) ── */
+body.auth-locked {
+  overflow: hidden;
+}
+body.auth-locked > header,
+body.auth-locked > main,
+body.auth-locked > footer,
+body.auth-locked > .lightbox {
+  display: none !important;
+}
+.auth-gate {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: var(--paper);
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+body.auth-locked .auth-gate {
+  display: flex;
+}
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border: 1px solid var(--rule);
+  border-top: 2px solid var(--rule-strong);
+  box-shadow: var(--shadow-hover);
+  padding: 32px 30px 26px;
+}
+.auth-marks {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+.auth-marks img.rtih { height: 22px; width: auto; display: block; }
+.auth-marks .mark-sep { width: 1px; height: 16px; background: var(--rule); }
+.auth-marks img.pw { height: 18px; width: auto; display: block; }
+.auth-eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--stone);
+  margin: 0 0 6px;
+}
+.auth-title {
+  font-family: var(--serif);
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 0 0 10px;
+}
+.auth-title em {
+  font-style: italic;
+  color: var(--accent);
+}
+.auth-sub {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  margin: 0 0 22px;
+}
+.auth-form {
+  display: flex;
+  flex-direction: column;
+}
+.auth-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--stone);
+  margin-bottom: 5px;
+}
+.auth-input {
+  font-family: var(--sans);
+  font-size: 14px;
+  color: var(--ink);
+  background: #faf9f6;
+  border: 1px solid var(--rule);
+  padding: 10px 12px;
+  margin-bottom: 14px;
+  outline: none;
+  transition: border-color 140ms ease, background 140ms ease;
+}
+.auth-input:focus {
+  background: #ffffff;
+  border-color: var(--accent);
+}
+.auth-error {
+  min-height: 18px;
+  font-size: 12.5px;
+  color: #991b1b;
+  margin: 0 0 10px;
+}
+.auth-submit {
+  appearance: none;
+  background: var(--ink);
+  color: #faf9f6;
+  border: 0;
+  padding: 11px 16px;
+  font-family: var(--sans);
+  font-size: 13.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 140ms ease;
+}
+.auth-submit:hover:not(:disabled) {
+  background: var(--accent);
+}
+.auth-submit:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+.auth-note {
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: var(--stone);
+  border-top: 1px solid var(--rule);
+  margin: 18px 0 0;
+  padding-top: 12px;
+}
+
+.nav-lock-btn {
+  appearance: none;
+  background: none;
+  border: 1px solid var(--rule);
+  padding: 4px 10px;
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--stone);
+  cursor: pointer;
+  transition: color 140ms ease, border-color 140ms ease;
+}
+.nav-lock-btn:hover {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+/* ── Embedded app credentials box ── */
+.app-creds-panel {
+  margin-top: 18px;
+  border-top: 2px solid var(--accent);
+}
+.cred-field {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+.cred-val {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+  font-size: 12px !important;
+  background: #f4f2ec;
+  border: 1px solid var(--rule);
+  padding: 2px 7px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.cred-action {
+  appearance: none;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  padding: 1px 0;
+  font-family: var(--sans);
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--stone);
+  cursor: pointer;
+  transition: color 140ms ease, border-color 140ms ease;
+}
+.cred-action:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.cred-action.copied {
+  color: var(--live);
+  border-bottom-color: var(--live);
+}
+
 @media (max-width: 1024px) {
   .figures { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .fig-item:nth-child(4) { border-left: 0; padding-left: 0; }

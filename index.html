@@ -7,9 +7,31 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=8" />
+  <link rel="stylesheet" href="styles.css?v=9" />
 </head>
-<body>
+<body class="auth-locked">
+  <div class="auth-gate" id="authGate" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <div class="auth-card">
+      <div class="auth-marks">
+        <img class="rtih" src="assets/logo-rtih.png" alt="RTIH" />
+        <span class="mark-sep" aria-hidden="true"></span>
+        <img class="pw" src="assets/logo-pw.png" alt="PeopleWave Solutions" />
+      </div>
+      <p class="auth-eyebrow">Protected Implementation Record</p>
+      <h1 class="auth-title" id="authTitle">StartupOS <em>LMS</em> Report</h1>
+      <p class="auth-sub">Sign in to view deployment telemetry, evidence screenshots, and embedded BI &amp; observability credentials.</p>
+      <form class="auth-form" id="authForm" autocomplete="on" novalidate>
+        <label class="auth-label" for="authUser">Username</label>
+        <input class="auth-input" id="authUser" name="username" type="text" autocomplete="username" placeholder="Enter username" required autofocus />
+        <label class="auth-label" for="authPass">Password</label>
+        <input class="auth-input" id="authPass" name="password" type="password" autocomplete="current-password" placeholder="Enter password" required />
+        <p class="auth-error" id="authError" role="alert" aria-live="polite"></p>
+        <button class="auth-submit" id="authSubmit" type="submit">Unlock Report</button>
+      </form>
+      <p class="auth-note">Credentials inside this static report are encrypted with AES-256-GCM (PBKDF2-SHA256) and decrypted locally in your browser.</p>
+    </div>
+  </div>
+
   <header class="site-header">
     <div class="wrap site-header__inner">
       <a class="marks" href="#top" aria-label="StartupOS LMS top">
@@ -21,6 +43,7 @@
         <a href="#access">Access</a>
         <a href="#dataset">Scale</a>
         <a href="#requirements">Requirements</a>
+        <button type="button" class="nav-lock-btn" id="lockBtn" title="Lock report">Lock</button>
       </nav>
     </div>
   </header>
@@ -86,7 +109,7 @@
       <div class="wrap">
         <div class="wide-head">
           <h2><span class="chapter-num">01</span>Access &amp; Personas</h2>
-          <span class="mono" style="color: var(--stone);">Passwords omitted — request from RTIH / PeopleWave team</span>
+          <span class="mono" style="color: var(--stone);">BI &amp; observability credentials unlocked via report sign-in</span>
         </div>
         <div class="two-col-boxes">
           <div class="box-panel">
@@ -127,6 +150,18 @@
                 </tbody>
               </table>
             </div>
+          </div>
+        </div>
+
+        <div class="box-panel app-creds-panel" id="appCredsContainer">
+          <h3 class="subhead">Embedded App Credentials — BI &amp; Observability</h3>
+          <div class="table-scroll" style="border: 0; box-shadow: none; padding: 0;">
+            <table class="ledger">
+              <thead>
+                <tr><th>Application</th><th>URL</th><th>Username</th><th>Password</th><th>Notes</th></tr>
+              </thead>
+              <tbody id="appCredsBody"></tbody>
+            </table>
           </div>
         </div>
       </div>
@@ -238,6 +273,7 @@
     </div>
   </div>
 
-  <script src="app.js?v=8"></script>
+  <script src="auth.js?v=9"></script>
+  <script src="app.js?v=9"></script>
 </body>
 </html>
