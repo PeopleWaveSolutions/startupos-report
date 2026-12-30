@@ -123,8 +123,20 @@ let activeModalList = [];
 let lbIndex = 0;
 let modalHeading = "";
 
-function renderGallery(cat) {
-  const list = cat === "all" ? SHOTS : SHOTS.filter((s) => s.cat === cat);
+const FEATURED_FILES = new Set([
+  "participant_dashboard.png",
+  "course_player.png",
+  "courses_catalog.png",
+  "mentor_dashboard.png",
+  "coordinator_dashboard.png",
+  "cm_office_dashboard.png",
+  "library_pdf_viewer.png",
+  "superset_lms.png",
+  "grafana_overview.png",
+]);
+
+function renderGallery() {
+  const list = SHOTS.filter((s) => FEATURED_FILES.has(s.file));
   galleryGrid.innerHTML = list
     .map(
       (s, i) => `
@@ -147,14 +159,6 @@ function renderGallery(cat) {
     });
   });
 }
-
-document.querySelectorAll("#gallery .tab-btn").forEach((btn) => {
-  btn.addEventListener("click", () => {
-    document.querySelectorAll("#gallery .tab-btn").forEach((b) => b.classList.remove("active"));
-    btn.classList.add("active");
-    renderGallery(btn.dataset.cat);
-  });
-});
 
 // Multi-screenshot Evidence Gallery Modal
 const lightbox = document.getElementById("lightbox");
@@ -343,7 +347,7 @@ const io = new IntersectionObserver(
 sections.forEach((s) => io.observe(s));
 
 // Init
-renderGallery("all");
+renderGallery();
 fetch("data.json")
   .then((r) => r.json())
   .then((data) => {
