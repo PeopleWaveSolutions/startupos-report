@@ -262,9 +262,14 @@ function renderReqs() {
 
   reqBody.innerHTML = filteredReqs
     .map((r) => {
-      const files = (REQ_SHOTS[r.id] || []).filter((f) => SHOT_BY_FILE[f]);
-      const screenCell = files.length
-        ? `<button type="button" class="screens-btn" data-req="${escapeHtml(r.id)}">${files.length} ${files.length === 1 ? "screen" : "screens"}</button>`
+      const list = (REQ_SHOTS[r.id] || []).map((f) => SHOT_BY_FILE[f]).filter(Boolean);
+      const screenCell = list.length
+        ? `<div class="req-thumbs">${list
+            .map(
+              (s, i) =>
+                `<button type="button" class="req-thumb-btn" data-req="${escapeHtml(r.id)}" data-idx="${i}" title="${escapeHtml(s.title)}" aria-label="${escapeHtml(r.id)}: ${escapeHtml(s.title)}"><img src="assets/${escapeHtml(s.file)}" alt="${escapeHtml(s.title)}" loading="lazy" /></button>`
+            )
+            .join("")}</div>`
         : `<span class="screens-none">&mdash;</span>`;
       return `
     <tr>
@@ -274,18 +279,19 @@ function renderReqs() {
       <td>${escapeHtml(r.summary)}</td>
       <td class="nowrap"><span class="${statusClass(r.status)}">${escapeHtml(r.status)}</span></td>
       <td>${escapeHtml(r.evidence)}</td>
-      <td class="nowrap">${screenCell}</td>
+      <td class="req-screens-cell">${screenCell}</td>
     </tr>`;
     })
     .join("");
 
-  reqBody.querySelectorAll(".screens-btn").forEach((btn) => {
+  reqBody.querySelectorAll(".req-thumb-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       const id = btn.dataset.req;
+      const startIdx = Number(btn.dataset.idx) || 0;
       const req = allReqs.find((x) => x.id === id);
       const list = (REQ_SHOTS[id] || []).map((f) => SHOT_BY_FILE[f]).filter(Boolean);
       if (list.length) {
-        openGalleryModal(list, 0, `${id} — ${req ? req.summary : ""}`);
+        openGalleryModal(list, startIdx, `${id} — ${req ? req.summary : ""}`);
       }
     });
   });
