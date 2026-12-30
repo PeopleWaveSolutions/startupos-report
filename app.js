@@ -1,18 +1,28 @@
 const SHOTS = [
   { file: "01_participant_dashboard.png", cat: "roles", title: "Participant Dashboard", ref: "R-007 · R-033" },
-  { file: "09_mentor_dashboard.png", cat: "roles", title: "Mentor Dashboard", ref: "R-007 · R-015" },
-  { file: "10_coordinator_dashboard.png", cat: "roles", title: "Spoke Coordinator Dashboard", ref: "R-017 · R-024" },
-  { file: "11_admin_dashboard.png", cat: "roles", title: "Administrator Dashboard", ref: "R-004 · R-016" },
-  { file: "12_cm_office_dashboard.png", cat: "roles", title: "CM Office Executive View", ref: "R-007 · R-016" },
+  { file: "16_mentor_dashboard.png", cat: "roles", title: "Mentor Dashboard", ref: "R-007 · R-015" },
+  { file: "17_coordinator_dashboard.png", cat: "roles", title: "Spoke Coordinator Dashboard", ref: "R-017 · R-024" },
+  { file: "18_admin_dashboard.png", cat: "roles", title: "Administrator Dashboard", ref: "R-004 · R-016" },
+  { file: "19_cm_office_dashboard.png", cat: "roles", title: "CM Office Executive View", ref: "R-007 · R-016" },
+
+  { file: "03_course_player.png", cat: "learning", title: "2-Column Course Player (Live MP4)", ref: "R-013" },
   { file: "02_courses_catalog.png", cat: "learning", title: "Course Catalogue (523 courses)", ref: "R-001 · R-032" },
-  { file: "03_course_player.png", cat: "learning", title: "2-Column Course Player", ref: "R-013" },
-  { file: "04_knowledge_library.png", cat: "learning", title: "Knowledge Library (pdf.js)", ref: "R-019 · R-031" },
-  { file: "05_quizzes.png", cat: "learning", title: "Quizzes & Question Banks", ref: "R-003 · R-080" },
-  { file: "06_trl_milestones.png", cat: "learning", title: "TRL Milestone Journey", ref: "R-022" },
-  { file: "07_ai_copilot.png", cat: "learning", title: "Venture Pilot AI Copilot", ref: "Gemini 3.1" },
-  { file: "08_certificates.png", cat: "learning", title: "Verified Certificates", ref: "R-016" },
-  { file: "13_grafana_overview.png", cat: "ops", title: "Grafana Platform SLOs", ref: "R-018" },
-  { file: "14_superset_lms.png", cat: "ops", title: "Apache Superset LMS Analytics", ref: "R-038 · R-075" },
+  { file: "04_knowledge_library.png", cat: "learning", title: "Knowledge Library", ref: "R-019 · R-031" },
+  { file: "05_library_pdf_viewer.png", cat: "learning", title: "Inline Document Viewer (pdf.js)", ref: "R-036" },
+  { file: "06_quizzes.png", cat: "learning", title: "Quizzes & Question Banks", ref: "R-003 · R-080" },
+  { file: "07_trl_milestones.png", cat: "learning", title: "TRL Milestone Journey", ref: "R-022" },
+  { file: "14_certificates.png", cat: "learning", title: "Verified Certificates", ref: "R-016" },
+
+  { file: "08_ventures.png", cat: "community", title: "Ventures Directory", ref: "R-023" },
+  { file: "09_forum.png", cat: "community", title: "Discussion Forum (609 threads)", ref: "R-027" },
+  { file: "10_events.png", cat: "community", title: "Events & Demo Day", ref: "R-030" },
+  { file: "11_policies.png", cat: "community", title: "Policies & Acknowledgements", ref: "R-037" },
+  { file: "12_surveys.png", cat: "community", title: "Surveys & NPS", ref: "R-074" },
+  { file: "13_ai_copilot.png", cat: "community", title: "Venture Pilot AI Copilot", ref: "Gemini 3.1" },
+  { file: "15_search_results.png", cat: "community", title: "Global Search (Ctrl+K)", ref: "R-033" },
+
+  { file: "20_grafana_overview.png", cat: "ops", title: "Grafana Platform SLOs", ref: "R-018" },
+  { file: "21_superset_lms.png", cat: "ops", title: "Apache Superset LMS Analytics", ref: "R-038 · R-075" },
 ];
 
 const galleryGrid = document.getElementById("galleryGrid");
