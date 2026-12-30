@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
   <header class="site-header">
@@ -167,10 +167,11 @@
         <div class="wide-head">
           <h2><span class="chapter-num">03</span>Platform Screens</h2>
           <div class="tab-row" role="tablist" aria-label="Filter screenshots">
-            <button class="tab-btn active" data-cat="all" role="tab">All (21)</button>
+            <button class="tab-btn active" data-cat="all" role="tab">All (31)</button>
             <button class="tab-btn" data-cat="roles" role="tab">Roles (5)</button>
-            <button class="tab-btn" data-cat="learning" role="tab">Learning (7)</button>
-            <button class="tab-btn" data-cat="community" role="tab">Ventures, Forum &amp; AI (7)</button>
+            <button class="tab-btn" data-cat="learning" role="tab">Learning (9)</button>
+            <button class="tab-btn" data-cat="community" role="tab">Ventures, Forum &amp; AI (8)</button>
+            <button class="tab-btn" data-cat="admin" role="tab">Admin &amp; Mentor (7)</button>
             <button class="tab-btn" data-cat="ops" role="tab">Ops &amp; BI (2)</button>
           </div>
         </div>
@@ -218,6 +219,7 @@
                 <th>Requirement Summary</th>
                 <th>Status</th>
                 <th>Evidence / Notes</th>
+                <th class="nowrap">Screens</th>
               </tr>
             </thead>
             <tbody id="reqBody"></tbody>
@@ -232,20 +234,28 @@
     <span>PeopleWave Solutions LLP &middot; 30 December 2026</span>
   </footer>
 
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot evidence gallery">
     <div class="lightbox-inner">
       <div class="lightbox-bar">
-        <span id="lightboxCap"></span>
+        <div class="lb-meta">
+          <div id="lightboxTitle" class="lb-title"></div>
+          <div id="lightboxCap" class="lb-sub"></div>
+        </div>
         <div class="lightbox-actions">
+          <span id="lbCounter" class="lb-counter"></span>
+          <a id="lbOpenFull" href="#" target="_blank" rel="noopener">Full HD</a>
           <button id="lbPrev" type="button">Prev</button>
           <button id="lbNext" type="button">Next</button>
           <button id="lbClose" type="button">Close</button>
         </div>
       </div>
-      <img id="lightboxImg" src="" alt="" />
+      <div class="lb-stage">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+      <div class="lb-thumbs" id="lbThumbs" aria-label="Linked screenshots"></div>
     </div>
   </div>
 
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>

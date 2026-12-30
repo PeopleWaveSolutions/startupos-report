@@ -536,51 +536,130 @@ figure.plate figcaption span.ref {
 }
 .csv-link:hover { color: var(--accent); border-bottom-color: var(--accent); }
 
-/* ── Lightbox ── */
+.screens-btn {
+  background: none;
+  border: 0;
+  border-bottom: 1px solid rgba(15, 76, 129, 0.35);
+  padding: 1px 0;
+  font-family: var(--sans);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--accent);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.screens-btn:hover {
+  border-bottom-color: var(--accent);
+}
+.screens-none {
+  color: var(--stone);
+  font-size: 12px;
+}
+
+/* ── Lightbox / Multi-Screenshot Evidence Gallery Modal ── */
 .lightbox {
   display: none;
   position: fixed;
   inset: 0;
   z-index: 100;
-  background: rgba(17, 17, 16, 0.94);
+  background: rgba(17, 17, 16, 0.92);
   align-items: center;
   justify-content: center;
-  padding: 28px;
+  padding: 20px;
 }
 .lightbox.open { display: flex; }
 .lightbox-inner {
-  max-width: 1360px;
+  max-width: 1440px;
   width: 100%;
+  max-height: 94vh;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 .lightbox-bar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  color: #e7e5e4;
-  font-size: 13px;
-  margin-bottom: 12px;
+  gap: 12px 20px;
+  color: #faf9f6;
+}
+.lb-title {
+  font-family: var(--serif);
+  font-size: 20px;
+  line-height: 1.2;
+  color: #faf9f6;
+}
+.lb-sub {
+  font-size: 12.5px;
+  color: #d6d3d1;
+  margin-top: 2px;
+}
+.lb-counter {
+  font-size: 12px;
+  color: #a8a29e;
+  font-variant-numeric: tabular-nums;
 }
 .lightbox-actions {
   display: flex;
-  gap: 14px;
+  align-items: center;
+  gap: 16px;
 }
-.lightbox-actions button {
+.lightbox-actions button,
+.lightbox-actions a {
   background: none;
   border: 0;
-  border-bottom: 1px solid rgba(231, 229, 228, 0.35);
+  border-bottom: 1px solid rgba(250, 249, 246, 0.35);
   color: #faf9f6;
   padding: 2px 0;
   font-family: var(--sans);
   font-size: 12.5px;
+  text-decoration: none;
   cursor: pointer;
 }
-.lightbox-actions button:hover { border-bottom-color: #faf9f6; }
+.lightbox-actions button:hover,
+.lightbox-actions a:hover { border-bottom-color: #faf9f6; }
+.lb-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  flex: 1 1 auto;
+}
 .lightbox img {
   width: 100%;
-  max-height: 82vh;
+  max-height: 70vh;
   object-fit: contain;
   display: block;
+  background: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+.lb-thumbs {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 4px 0 2px;
+}
+.lb-thumb {
+  flex: 0 0 132px;
+  background: #1c1917;
+  border: 2px solid transparent;
+  padding: 2px;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 140ms ease, border-color 140ms ease;
+}
+.lb-thumb:hover { opacity: 0.9; }
+.lb-thumb.active {
+  border-color: #faf9f6;
+  opacity: 1;
+}
+.lb-thumb img {
+  width: 100%;
+  height: 78px;
+  object-fit: cover;
+  display: block;
+  border: 0;
 }
 
 /* ── Footer ── */
