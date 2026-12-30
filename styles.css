@@ -15,7 +15,7 @@
   --shadow-hover: 0 2px 6px rgba(17, 17, 16, 0.07), 0 12px 28px rgba(17, 17, 16, 0.07);
   --serif: "Newsreader", Georgia, "Times New Roman", serif;
   --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --mono: var(--sans);
 }
 
 * { box-sizing: border-box; }
@@ -372,7 +372,11 @@ table.ledger td a:hover {
 }
 .nowrap { white-space: nowrap; }
 .center { text-align: center; }
-.mono { font-family: var(--mono); font-size: 11.5px; }
+.mono {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
 
 .st-live { color: var(--live); font-weight: 600; }
 .st-partial { color: var(--partial); font-weight: 500; }
